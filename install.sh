@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # AI Software Factory — Universal Installer (Mac / Linux / Termux)
-# Usage: curl -fsSL https://raw.githubusercontent.com/francky180/franc-system-template/master/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/harriskapital20-sys/TJ-system-template/master/install.sh | bash
 set -e
 
 echo ""
@@ -74,7 +74,7 @@ DEST="$HOME/ai-software-factory"
 if [ ! -d "$DEST" ]; then
   echo ""
   echo "▶ Cloning system to $DEST…"
-  git clone https://github.com/francky180/franc-system-template.git "$DEST"
+  git clone https://github.com/harriskapital20-sys/TJ-system-template.git "$DEST"
 fi
 
 cd "$DEST"

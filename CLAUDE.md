@@ -6,22 +6,22 @@ Paste your OS command below into a terminal. It installs everything in one go.
 
 ### 🪟 Windows (PowerShell — run as Administrator)
 ```powershell
-winget install OpenJS.NodeJS.LTS -e --accept-source-agreements --accept-package-agreements; winget install Git.Git -e --accept-source-agreements --accept-package-agreements; npm install -g @anthropic-ai/claude-code; git clone https://github.com/francky180/franc-system-template.git "$HOME\ai-software-factory"; cd "$HOME\ai-software-factory"; bash ai-tools/install-all.sh; claude
+winget install OpenJS.NodeJS.LTS -e --accept-source-agreements --accept-package-agreements; winget install Git.Git -e --accept-source-agreements --accept-package-agreements; npm install -g @anthropic-ai/claude-code; git clone https://github.com/harriskapital20-sys/TJ-system-template.git "$HOME\ai-software-factory"; cd "$HOME\ai-software-factory"; bash ai-tools/install-all.sh; claude
 ```
 
 ### 🍎 Mac (Terminal)
 ```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew install node git && npm install -g @anthropic-ai/claude-code && git clone https://github.com/francky180/franc-system-template.git ~/ai-software-factory && cd ~/ai-software-factory && bash ai-tools/install-all.sh && claude
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && brew install node git && npm install -g @anthropic-ai/claude-code && git clone https://github.com/harriskapital20-sys/TJ-system-template.git ~/ai-software-factory && cd ~/ai-software-factory && bash ai-tools/install-all.sh && claude
 ```
 
 ### 🐧 Linux (Debian / Ubuntu)
 ```bash
-sudo apt update && sudo apt install -y curl git && curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash - && sudo apt install -y nodejs && sudo npm install -g @anthropic-ai/claude-code && git clone https://github.com/francky180/franc-system-template.git ~/ai-software-factory && cd ~/ai-software-factory && bash ai-tools/install-all.sh && claude
+sudo apt update && sudo apt install -y curl git && curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash - && sudo apt install -y nodejs && sudo npm install -g @anthropic-ai/claude-code && git clone https://github.com/harriskapital20-sys/TJ-system-template.git ~/ai-software-factory && cd ~/ai-software-factory && bash ai-tools/install-all.sh && claude
 ```
 
 ### 📱 Termux (Android)
 ```bash
-pkg upgrade -y && pkg install nodejs-lts git -y && npm install -g @anthropic-ai/claude-code && git clone https://github.com/francky180/franc-system-template.git ~/ai-software-factory && cd ~/ai-software-factory && bash ai-tools/install-all.sh && claude
+pkg upgrade -y && pkg install nodejs-lts git -y && npm install -g @anthropic-ai/claude-code && git clone https://github.com/harriskapital20-sys/TJ-system-template.git ~/ai-software-factory && cd ~/ai-software-factory && bash ai-tools/install-all.sh && claude
 ```
 
 ## Rule 2 — Log in to Claude Max
@@ -59,7 +59,7 @@ IMPORTANT CONTEXT:
 - If something already exists, verify it instead of recreating it
 
 PUBLIC REPO ONLY:
-https://github.com/francky180/franc-system-template
+https://github.com/harriskapital20-sys/TJ-system-template
 
 CORE GOAL:
 Automatically prepare the environment so the repo is cloned if needed, opened, inspected, dependencies installed if needed, and ready to run from inside this Claude session.
@@ -83,15 +83,15 @@ PHASE 1 — ENVIRONMENT CHECK
 4. Do NOT reinstall them if already present
 
 PHASE 2 — REPO ACQUISITION
-1. Check whether folder "franc-system-template" already exists in the current workspace
+1. Check whether folder "TJ-system-template" already exists in the current workspace
 2. If missing, clone:
-   git clone https://github.com/francky180/franc-system-template
+   git clone https://github.com/harriskapital20-sys/TJ-system-template
 3. If it already exists, do not duplicate it
 4. Report the final folder path
 
 PHASE 3 — PROJECT ENTRY
 1. Change into:
-   franc-system-template
+   TJ-system-template
 2. Confirm the active working directory
 3. Briefly inspect the repo structure and report key files/folders found
 
@@ -132,7 +132,7 @@ Provide a clean final report with these sections:
 
 1. CURRENT STATUS
 - current working directory
-- whether franc-system-template is present
+- whether TJ-system-template is present
 - whether it is the active repo
 
 2. WHAT WAS DONE
@@ -171,7 +171,7 @@ SPECIAL INSTRUCTIONS:
 <!-- gitnexus:start -->
 # GitNexus — Code Intelligence
 
-This project is indexed by GitNexus as **franc-system-template** (239 symbols, 231 relationships, 0 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+This project is indexed by GitNexus as **TJ-system-template** (239 symbols, 231 relationships, 0 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
 
 > If any GitNexus tool warns the index is stale, run `npx gitnexus analyze` in terminal first.
 
@@ -187,7 +187,7 @@ This project is indexed by GitNexus as **franc-system-template** (239 symbols, 2
 
 1. `gitnexus_query({query: "<error or symptom>"})` — find execution flows related to the issue
 2. `gitnexus_context({name: "<suspect function>"})` — see all callers, callees, and process participation
-3. `READ gitnexus://repo/franc-system-template/process/{processName}` — trace the full execution flow step by step
+3. `READ gitnexus://repo/TJ-system-template/process/{processName}` — trace the full execution flow step by step
 4. For regressions: `gitnexus_detect_changes({scope: "compare", base_ref: "main"})` — see what your branch changed
 
 ## When Refactoring
@@ -226,10 +226,10 @@ This project is indexed by GitNexus as **franc-system-template** (239 symbols, 2
 
 | Resource | Use for |
 |----------|---------|
-| `gitnexus://repo/franc-system-template/context` | Codebase overview, check index freshness |
-| `gitnexus://repo/franc-system-template/clusters` | All functional areas |
-| `gitnexus://repo/franc-system-template/processes` | All execution flows |
-| `gitnexus://repo/franc-system-template/process/{name}` | Step-by-step execution trace |
+| `gitnexus://repo/TJ-system-template/context` | Codebase overview, check index freshness |
+| `gitnexus://repo/TJ-system-template/clusters` | All functional areas |
+| `gitnexus://repo/TJ-system-template/processes` | All execution flows |
+| `gitnexus://repo/TJ-system-template/process/{name}` | Step-by-step execution trace |
 
 ## Self-Check Before Finishing
 

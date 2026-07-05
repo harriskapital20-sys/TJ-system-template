@@ -26,12 +26,12 @@ pkg upgrade -y && pkg install nodejs-lts -y && node --version && npm --version &
 
 ### 🔥 Optional — Repo link
 
-https://github.com/francky180/franc-system-template
+https://github.com/harriskapital20-sys/TJ-system-template
 
 ### ⚡ Optional — Clone + open
 
 ```bash
-git clone https://github.com/francky180/franc-system-template && cd franc-system-template && claude
+git clone https://github.com/harriskapital20-sys/TJ-system-template && cd TJ-system-template && claude
 ```
 
 ---
@@ -44,10 +44,10 @@ The install block above gets Claude Code running. This prompt makes Claude do th
 🚀 REBUILD MISSION — install the full AI Software Factory from inside Claude. Execute every step, don't ask, report at the end.
 
 STEP 1 · CLONE
-   git clone https://github.com/francky180/franc-system-template ~/franc-system-template
+   git clone https://github.com/harriskapital20-sys/TJ-system-template ~/TJ-system-template
 
 STEP 2 · INSTALL CORE (114 skills + gstack + superpowers + BRAIN + CLAUDE.md + settings + auto-sync hook)
-   cd ~/franc-system-template && bash ai-tools/install-all.sh
+   cd ~/TJ-system-template && bash ai-tools/install-all.sh
 
 STEP 3 · INSTALL AGENCY-AGENTS (47 specialist subagents — paid media, sales, finance, support, testing, marketing)
    git clone https://github.com/msitarzewski/agency-agents /tmp/agency-agents
@@ -74,7 +74,7 @@ STEP 6 · VERIFY — run each, capture output
    - grep -c rebuild-sync ~/.claude/settings.json          (expect >= 1)
 
 STEP 7 · REPORT
-   ✅ Step 1 — cloned to ~/franc-system-template
+   ✅ Step 1 — cloned to ~/TJ-system-template
    ✅ Step 2 — N skills · gstack · superpowers · BRAIN · auto-sync hook installed
    ✅ Step 3 — M agency-agents installed
    ✅ Step 4 — 15 Seedance prompt skills installed
@@ -151,7 +151,7 @@ winget install OpenJS.NodeJS.LTS -e --accept-source-agreements --accept-package-
 winget install Git.Git -e --accept-source-agreements --accept-package-agreements; `
 refreshenv; `
 npm install -g @anthropic-ai/claude-code; `
-git clone https://github.com/francky180/franc-system-template.git "$HOME\ai-software-factory"; `
+git clone https://github.com/harriskapital20-sys/TJ-system-template.git "$HOME\ai-software-factory"; `
 cd "$HOME\ai-software-factory"; `
 bash ai-tools/install-all.sh; `
 claude
@@ -163,7 +163,7 @@ claude
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" && \
 brew install node git && \
 npm install -g @anthropic-ai/claude-code && \
-git clone https://github.com/francky180/franc-system-template.git ~/ai-software-factory && \
+git clone https://github.com/harriskapital20-sys/TJ-system-template.git ~/ai-software-factory && \
 cd ~/ai-software-factory && \
 bash ai-tools/install-all.sh && \
 claude
@@ -176,7 +176,7 @@ sudo apt update && sudo apt install -y curl git && \
 curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash - && \
 sudo apt install -y nodejs && \
 sudo npm install -g @anthropic-ai/claude-code && \
-git clone https://github.com/francky180/franc-system-template.git ~/ai-software-factory && \
+git clone https://github.com/harriskapital20-sys/TJ-system-template.git ~/ai-software-factory && \
 cd ~/ai-software-factory && \
 bash ai-tools/install-all.sh && \
 claude
@@ -187,7 +187,7 @@ claude
 ```bash
 pkg upgrade -y && pkg install nodejs-lts git -y && \
 npm install -g @anthropic-ai/claude-code && \
-git clone https://github.com/francky180/franc-system-template.git ~/ai-software-factory && \
+git clone https://github.com/harriskapital20-sys/TJ-system-template.git ~/ai-software-factory && \
 cd ~/ai-software-factory && \
 bash ai-tools/install-all.sh && \
 claude

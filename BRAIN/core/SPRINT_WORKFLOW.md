@@ -1,7 +1,7 @@
 # SPRINT WORKFLOW — AI Software Factory Master Prompt
 
 Paste this into Claude Code as system instruction alongside [[core/MASTER_PROMPT]].
-This adds the Superpowers + gstack unified workflow on top of Franc's existing rules.
+This adds the Superpowers + gstack unified workflow on top of TJ's existing rules.
 
 **Connected**: [[core/MASTER_PROMPT]] | [[systems/AI_SOFTWARE_FACTORY]]
 

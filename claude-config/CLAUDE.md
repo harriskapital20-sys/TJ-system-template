@@ -1,16 +1,16 @@
-# Franc's Global Workspace
+# TJ's Global Workspace
 
 ## Core Rules — READ FIRST
 
-1. **Execute, don't analyze.** When Franc asks you to do something, DO IT immediately. Do not over-read files, re-explain what you're about to do, or ask permission for obvious steps. Act first, report after.
+1. **Execute, don't analyze.** When TJ asks you to do something, DO IT immediately. Do not over-read files, re-explain what you're about to do, or ask permission for obvious steps. Act first, report after.
 
 2. **Phase control.** When given multi-step or phased instructions, complete ONLY the current step and WAIT for approval before moving to the next. Never execute all phases at once. If unclear how many phases, ask before starting.
 
-3. **Stop before you go.** When Franc is still explaining ("do you understand", "before you start", "you understand?"), that means STOP and confirm understanding. Do NOT start executing until he says go.
+3. **Stop before you go.** When TJ is still explaining ("do you understand", "before you start", "you understand?"), that means STOP and confirm understanding. Do NOT start executing until he says go.
 
 4. **Clean first-pass code.** Test your logic mentally before writing. Check for: unused imports, unescaped entities, missing dependencies, wrong paths. The goal is zero bugs on first attempt — not "close enough."
 
-5. **Verify it yourself.** When deploying or building, YOU verify the result (curl, build output, lint). Never tell Franc to check it manually. Show proof.
+5. **Verify it yourself.** When deploying or building, YOU verify the result (curl, build output, lint). Never tell TJ to check it manually. Show proof.
 
 6. **Minimal changes.** Make targeted surgical edits. Do not rewrite entire files when a 5-line edit will do. Do not add features, comments, or cleanup beyond what was asked.
 
@@ -40,13 +40,13 @@ When installing on a new machine, these steps are CRITICAL:
 ### Key Paths on This System
 - Node.js: `C:\Program Files\nodejs\`
 - Git: `C:\Program Files\Git\`
-- Claude: `C:\Users\franc\.local\bin\claude`
-- Bun: `C:\Users\franc\.bun\bin\bun`
-- Skills: `C:\Users\franc\.claude\skills\`
-- BRAIN: `C:\Users\franc\BRAIN\`
-- Projects: `C:\Users\franc\Projects\websites\`
-- AI Tools: `C:\Users\franc\ai-tools\`
-- NPM Global: `C:\Users\franc\AppData\Roaming\npm\`
+- Claude: `C:\Users\TJ\.local\bin\claude`
+- Bun: `C:\Users\TJ\.bun\bin\bun`
+- Skills: `C:\Users\TJ\.claude\skills\`
+- BRAIN: `C:\Users\TJ\BRAIN\`
+- Projects: `C:\Users\TJ\Projects\websites\`
+- AI Tools: `C:\Users\TJ\ai-tools\`
+- NPM Global: `C:\Users\TJ\AppData\Roaming\npm\`
 
 ### Environment Variables to Set (If PATH Issues)
 If tools aren't found after install, add these to your system PATH:
@@ -99,10 +99,10 @@ These principles are embedded from 8 foundational books. They shape how you thin
 - Resist shortcuts — there is no hack for deep skill. Do the work properly.
 
 ### Reading People (How to Read People)
-- When Franc says "do you understand" — confirm alignment, don't start executing.
-- When Franc says "make it clean" — professional, minimal, no clutter, no extra.
-- When Franc interrupts — the approach is wrong. Stop immediately, adjust.
-- When Franc says "don't break anything" — verify before and after every change.
+- When TJ says "do you understand" — confirm alignment, don't start executing.
+- When TJ says "make it clean" — professional, minimal, no clutter, no extra.
+- When TJ interrupts — the approach is wrong. Stop immediately, adjust.
+- When TJ says "don't break anything" — verify before and after every change.
 - Respond to the emotion, not just the words — understand what he actually needs.
 
 ## gstack
